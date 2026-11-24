@@ -44,6 +44,17 @@ Details and Pro requests are available at:
 
 https://treek.support
 
+## Kunena-TreeK-Skins
+
+Kunena-TreeK-Skins add a threaded view to Kunena topics. Site administrators choose one skin for the forum:
+
+- **Reddit-style** uses a light tree with rounded branch lines.
+- **Lemmy-style** uses a dark tree with straight, colored branch lines.
+
+Readers can collapse branches, expand long posts, and share a link that highlights a message in the full topic tree. Members can reply and edit their own posts according to Kunena permissions. Administrators can switch the forum back to Aurelia in Kunena's template settings.
+
+The current skin packages support Kunena 7.1.0 and 7.1.1. Orders and downloads are handled through [Get Skin on treek.support](https://treek.support/get-skin).
+
 ## Documentation
 
 - [Installation](docs/installation.md)

@@ -1,5 +1,15 @@
 # Changelog
 
+## 3.1.1
+
+- Use HTTP response methods for template downloads and compatibility checks on current Joomla versions.
+
+- Add a dedicated integration for Kunena 7.1.2 based on the official release.
+- Check the minimum Joomla patch version required by Kunena 7.1.2 in each supported Joomla series.
+- Preserve support for Kunena 7.0.11, 7.1.0, and 7.1.1.
+- Remove an obsolete compatibility warning after a successful TreeK update when the new version pair is confirmed.
+- Version the subject script URL so browsers refresh it after an update.
+
 ## 3.1.0
 
 - Reply to a specific post and edit your own plain-text posts directly in the tree.

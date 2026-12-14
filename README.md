@@ -17,6 +17,16 @@ TreeK is built for Joomla and Kunena Forum.
 TreeK Free does not use analytics or send forum posts, user accounts, or browsing activity to TreeK's servers. 
 It contacts treek.support to download template files and check version compatibility.
 
+## Compatibility
+
+TreeK Free and Pro 3.1.1 support Kunena 7.0.11, 7.1.0, 7.1.1, and 7.1.2 on Joomla 5.4, 6.0, 6.1, and 6.2.
+
+For Kunena 7.1.2, the minimum Joomla versions are 5.4.12, 6.0.4, 6.1.4, and 6.2.2 in the corresponding Joomla series. Kunena 7.1.x requires PHP 8.3 or later.
+
+With Kunena 7.0.11, TreeK supports Joomla 5.4.7 or later on the 5.4 series. With Kunena 7.1.0 or 7.1.1, Joomla 5.4.10 or later is required on that series.
+
+An internet connection is required during installation to download the matching TreeK template files. Reinstall TreeK after updating Kunena.
+
 ## Editions
 
 TreeK is published in two editions:
@@ -53,7 +63,7 @@ Kunena-TreeK-Skins add a threaded view to Kunena topics. Site administrators cho
 
 Readers can collapse branches, expand long posts, and share a link that highlights a message in the full topic tree. Members can reply and edit their own posts according to Kunena permissions. Administrators can switch the forum back to Aurelia in Kunena's template settings.
 
-The current skin packages support Kunena 7.1.0 and 7.1.1. Orders and downloads are handled through [Get Skin on treek.support](https://treek.support/get-skin).
+The current skin packages support Kunena 7.1.0, 7.1.1, and 7.1.2. Orders and downloads are handled through [Get Skin on treek.support](https://treek.support/get-skin).
 
 ## Documentation
 

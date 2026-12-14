@@ -3,6 +3,17 @@
     <changelog>
         <element>pkg_treek</element>
         <type>package</type>
+        <version>3.1.1</version>
+        <addition><item>Support Kunena 7.1.2 with a dedicated set of integration files.</item></addition>
+        <change><item>Check the Joomla patch requirements for Kunena 7.1.2 in Joomla 5.4, 6.0, 6.1, and 6.2.</item></change>
+        <fix>
+            <item>Clear obsolete compatibility warnings after verified installation and refresh the browser copy of the subject script.</item>
+            <item>Use HTTP response methods for template downloads and compatibility checks on current Joomla versions.</item>
+        </fix>
+    </changelog>
+    <changelog>
+        <element>pkg_treek</element>
+        <type>package</type>
         <version>3.1.0</version>
         <addition>
             <item>Reply to a specific post directly from the tree with a compact text form and optional topic notifications.</item>
